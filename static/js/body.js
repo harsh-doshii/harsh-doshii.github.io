@@ -202,12 +202,13 @@
     for (const d = new Date(start); d <= today; d.setDate(d.getDate() + 1)) dates.push(new Date(d));
     const weeks = Math.ceil((dates.length + offset) / 7);
     const cell = weeks <= 8 ? 20 : weeks <= 16 ? 16 : 12, gap = weeks <= 16 ? 3 : 2;
+    const trained = dates.filter((d) => byDay[dayKey(d)]).length;
     const vols = dates.map((d) => (byDay[dayKey(d)] || {}).volume_lb || 0).filter(Boolean).sort((a, b) => a - b);
     const q = [0.2, 0.4, 0.6, 0.8].map((p) => vols[Math.floor(p * (vols.length - 1))] || 0);
-    const bin = (v) => (v ? 1 + q.filter((t) => v > t).length : 0);
+    const bin = (day) => (!day ? 0 : day.volume_lb ? 1 + q.filter((t) => day.volume_lb > t).length : 1);
     const W = 30 + weeks * (cell + gap), H = 18 + 7 * (cell + gap);
     const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', class: 'bp-heat', style: `width:${W}px;max-width:100%` });
-    svg.setAttribute('aria-label', `Training calendar from ${fmtDate(start)}: ${vols.length} training days. Darker means more volume.`);
+    svg.setAttribute('aria-label', `Training calendar from ${fmtDate(start)}: ${trained} training days. Darker means more volume.`);
     ['Mon', 'Wed', 'Fri'].forEach((d, k) => {
       const t = svgEl('text', { x: 0, y: 18 + (1 + 2 * k) * (cell + gap) + cell * 0.75, class: 'bp-tick' });
       t.textContent = d;
@@ -225,7 +226,7 @@
         svg.append(t);
       }
       const day = byDay[dayKey(d)];
-      const rect = svgEl('rect', { x: cx, y: cy, width: cell, height: cell, rx: cell > 12 ? 3 : 2, class: `bp-heat-${bin(day ? day.volume_lb : 0)}` });
+      const rect = svgEl('rect', { x: cx, y: cy, width: cell, height: cell, rx: cell > 12 ? 3 : 2, class: `bp-heat-${bin(day)}` });
       rect.addEventListener('pointerenter', () => {
         tip.replaceChildren(
           el('div', { class: 'bp-tip-date', text: fmtDateLong(d) }),
