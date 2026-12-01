@@ -5,8 +5,8 @@
  "timezone": "America/Los_Angeles",
  "coverage": {
   "first_date": "2026-10-20",
-  "last_date": "2026-11-29",
-  "workouts": 14
+  "last_date": "2026-11-30",
+  "workouts": 15
  },
  "methodology": {
   "working_sets": "Warm-up sets are excluded everywhere.",
@@ -284,37 +284,28 @@
     "quadriceps": 13.5,
     "upper_back": 1.5
    }
+  },
+  {
+   "date": "2026-11-30",
+   "sessions": 1,
+   "minutes": 5,
+   "working_sets": 16,
+   "volume_lb": 1940,
+   "groups": {
+    "Chest": 7,
+    "Core": 3,
+    "Other": 6
+   },
+   "muscles": {
+    "abdominals": 3.0,
+    "chest": 7.0,
+    "forearms": 1.5,
+    "shoulders": 3.5,
+    "triceps": 3.5
+   }
   }
  ],
  "exercises": [
-  {
-   "id": "79D0BB3A",
-   "title": "Bench Press (Barbell)",
-   "equipment": "barbell",
-   "group": "Chest",
-   "type": "weight_reps",
-   "measure": "e1rm",
-   "sessions": [
-    {
-     "date": "2026-10-29",
-     "value": 100.0,
-     "weight": 75.0,
-     "reps": 10
-    },
-    {
-     "date": "2026-11-03",
-     "value": 100.0,
-     "weight": 75.0,
-     "reps": 10
-    },
-    {
-     "date": "2026-11-17",
-     "value": 106.7,
-     "weight": 80.0,
-     "reps": 10
-    }
-   ]
-  },
   {
    "id": "50DFDFAB",
    "title": "Incline Bench Press (Barbell)",
@@ -339,6 +330,40 @@
      "date": "2026-11-17",
      "value": 100.0,
      "weight": 75.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-30",
+     "value": 118.3,
+     "weight": 101.4,
+     "reps": 5
+    }
+   ]
+  },
+  {
+   "id": "79D0BB3A",
+   "title": "Bench Press (Barbell)",
+   "equipment": "barbell",
+   "group": "Chest",
+   "type": "weight_reps",
+   "measure": "e1rm",
+   "sessions": [
+    {
+     "date": "2026-10-29",
+     "value": 100.0,
+     "weight": 75.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-03",
+     "value": 100.0,
+     "weight": 75.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-17",
+     "value": 106.7,
+     "weight": 80.0,
      "reps": 10
     }
    ]
@@ -383,6 +408,26 @@
      "date": "2026-11-28",
      "value": 15,
      "reps": 15
+    },
+    {
+     "date": "2026-11-30",
+     "value": 25,
+     "reps": 25
+    }
+   ]
+  },
+  {
+   "id": "B74A95BB",
+   "title": "Kneeling Push Up",
+   "equipment": "none",
+   "group": "Chest",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-30",
+     "value": 25,
+     "reps": 25
     }
    ]
   },
@@ -1020,6 +1065,21 @@
    ]
   },
   {
+   "id": "08590920",
+   "title": "Hanging Knee Raise",
+   "equipment": "none",
+   "group": "Core",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-30",
+     "value": 15,
+     "reps": 15
+    }
+   ]
+  },
+  {
    "id": "970ADF87",
    "title": "Hollow Rock",
    "equipment": "none",
@@ -1060,6 +1120,11 @@
      "date": "2026-11-26",
      "value": 5,
      "reps": 5
+    },
+    {
+     "date": "2026-11-30",
+     "value": 12,
+     "reps": 12
     }
    ]
   },
@@ -1080,6 +1145,21 @@
    ]
   },
   {
+   "id": "0222DB42",
+   "title": "Rowing Machine",
+   "equipment": "machine",
+   "group": "Other",
+   "type": "distance_duration",
+   "measure": "distance",
+   "sessions": [
+    {
+     "date": "2026-11-30",
+     "value": 1000,
+     "seconds": 80
+    }
+   ]
+  },
+  {
    "id": "A1F47ACC",
    "title": "Wall Ball",
    "equipment": "other",
@@ -1096,5 +1176,5 @@
    ]
   }
  ],
- "generated_at": "2026-11-30T05:44:53+00:00"
+ "generated_at": "2026-12-01T03:38:01+00:00"
 }
