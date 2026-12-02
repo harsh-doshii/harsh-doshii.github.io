@@ -5,8 +5,8 @@
  "timezone": "America/Los_Angeles",
  "coverage": {
   "first_date": "2026-10-20",
-  "last_date": "2026-11-30",
-  "workouts": 15
+  "last_date": "2026-12-01",
+  "workouts": 16
  },
  "methodology": {
   "working_sets": "Warm-up sets are excluded everywhere.",
@@ -303,6 +303,30 @@
     "shoulders": 3.5,
     "triceps": 3.5
    }
+  },
+  {
+   "date": "2026-12-01",
+   "sessions": 1,
+   "minutes": 3,
+   "working_sets": 14,
+   "volume_lb": 4409,
+   "groups": {
+    "Back": 5,
+    "Legs": 7,
+    "Other": 2
+   },
+   "muscles": {
+    "biceps": 2.5,
+    "calves": 1.0,
+    "forearms": 2.5,
+    "glutes": 6.0,
+    "hamstrings": 3.5,
+    "lats": 7.5,
+    "lower_back": 2.5,
+    "quadriceps": 4.5,
+    "traps": 2.5,
+    "upper_back": 5.0
+   }
   }
  ],
  "exercises": [
@@ -534,6 +558,27 @@
    ]
   },
   {
+   "id": "56808FD2",
+   "title": "Pull Up (Band)",
+   "equipment": "resistance_band",
+   "group": "Back",
+   "type": "bodyweight_assisted",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-24",
+     "value": 7,
+     "reps": 7
+    },
+    {
+     "date": "2026-12-01",
+     "value": 8,
+     "reps": 8,
+     "weight": 33.1
+    }
+   ]
+  },
+  {
    "id": "4F5866F8",
    "title": "Back Extension (Hyperextension)",
    "equipment": "machine",
@@ -563,17 +608,24 @@
    ]
   },
   {
-   "id": "56808FD2",
-   "title": "Pull Up (Band)",
-   "equipment": "resistance_band",
-   "group": "Back",
-   "type": "bodyweight_assisted",
-   "measure": "reps",
+   "id": "C6272009",
+   "title": "Deadlift (Barbell)",
+   "equipment": "barbell",
+   "group": "Legs",
+   "type": "weight_reps",
+   "measure": "e1rm",
    "sessions": [
     {
      "date": "2026-11-24",
-     "value": 7,
+     "value": 176.7,
+     "weight": 143.3,
      "reps": 7
+    },
+    {
+     "date": "2026-12-01",
+     "value": 139.6,
+     "weight": 110.2,
+     "reps": 8
     }
    ]
   },
@@ -659,22 +711,6 @@
    ]
   },
   {
-   "id": "C6272009",
-   "title": "Deadlift (Barbell)",
-   "equipment": "barbell",
-   "group": "Legs",
-   "type": "weight_reps",
-   "measure": "e1rm",
-   "sessions": [
-    {
-     "date": "2026-11-24",
-     "value": 176.7,
-     "weight": 143.3,
-     "reps": 7
-    }
-   ]
-  },
-  {
    "id": "3D0C7C75",
    "title": "Goblet Squat",
    "equipment": "dumbbell",
@@ -687,6 +723,21 @@
      "value": 30.9,
      "weight": 22.0,
      "reps": 12
+    }
+   ]
+  },
+  {
+   "id": "70D4EBBF",
+   "title": "Jump Squat",
+   "equipment": "none",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-01",
+     "value": 30,
+     "reps": 30
     }
    ]
   },
@@ -1145,6 +1196,21 @@
    ]
   },
   {
+   "id": "F49E31D6",
+   "title": "Mountain Climber",
+   "equipment": "none",
+   "group": "Other",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-01",
+     "value": 80,
+     "reps": 80
+    }
+   ]
+  },
+  {
    "id": "0222DB42",
    "title": "Rowing Machine",
    "equipment": "machine",
@@ -1176,5 +1242,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-01T03:38:01+00:00"
+ "generated_at": "2026-12-02T04:21:26+00:00"
 }
