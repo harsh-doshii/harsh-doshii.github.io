@@ -5,8 +5,8 @@
  "timezone": "America/Los_Angeles",
  "coverage": {
   "first_date": "2026-10-20",
-  "last_date": "2026-12-01",
-  "workouts": 16
+  "last_date": "2026-12-03",
+  "workouts": 17
  },
  "methodology": {
   "working_sets": "Warm-up sets are excluded everywhere.",
@@ -326,6 +326,22 @@
     "quadriceps": 4.5,
     "traps": 2.5,
     "upper_back": 5.0
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "sessions": 1,
+   "minutes": 8,
+   "working_sets": 32,
+   "volume_lb": 3862,
+   "groups": {
+    "Legs": 6,
+    "Other": 26
+   },
+   "muscles": {
+    "glutes": 3.0,
+    "hamstrings": 3.0,
+    "quadriceps": 6.0
    }
   }
  ],
@@ -774,6 +790,21 @@
    ]
   },
   {
+   "id": "3FF6A22E",
+   "title": "Pistol Squat",
+   "equipment": "none",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-03",
+     "value": 7,
+     "reps": 7
+    }
+   ]
+  },
+  {
    "id": "487B3755",
    "title": "Single Leg Hip Thrust",
    "equipment": "none",
@@ -1176,6 +1207,49 @@
      "date": "2026-11-30",
      "value": 12,
      "reps": 12
+    },
+    {
+     "date": "2026-12-03",
+     "value": 8,
+     "reps": 8
+    }
+   ]
+  },
+  {
+   "id": "A1F47ACC",
+   "title": "Wall Ball",
+   "equipment": "other",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-11-25",
+     "value": 30.9,
+     "weight": 30.9,
+     "reps": 14
+    },
+    {
+     "date": "2026-12-03",
+     "value": 30.9,
+     "weight": 30.9,
+     "reps": 14
+    }
+   ]
+  },
+  {
+   "id": "F51D9080",
+   "title": "Ball Slams",
+   "equipment": "other",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-12-03",
+     "value": 26.5,
+     "weight": 26.5,
+     "reps": 8
     }
    ]
   },
@@ -1192,6 +1266,20 @@
      "value": 59.5,
      "weight": 59.5,
      "reps": 2
+    }
+   ]
+  },
+  {
+   "id": "040BA2E3",
+   "title": "Jump Rope",
+   "equipment": "other",
+   "group": "Other",
+   "type": "duration",
+   "measure": "time",
+   "sessions": [
+    {
+     "date": "2026-12-03",
+     "value": 45
     }
    ]
   },
@@ -1226,21 +1314,20 @@
    ]
   },
   {
-   "id": "A1F47ACC",
-   "title": "Wall Ball",
-   "equipment": "other",
+   "id": "AC1BB830",
+   "title": "Running",
+   "equipment": "none",
    "group": "Other",
-   "type": "weight_reps",
-   "measure": "best_set",
+   "type": "distance_duration",
+   "measure": "distance",
    "sessions": [
     {
-     "date": "2026-11-25",
-     "value": 30.9,
-     "weight": 30.9,
-     "reps": 14
+     "date": "2026-12-03",
+     "value": 400,
+     "seconds": 90
     }
    ]
   }
  ],
- "generated_at": "2026-12-02T04:21:26+00:00"
+ "generated_at": "2026-12-04T21:30:13+00:00"
 }
