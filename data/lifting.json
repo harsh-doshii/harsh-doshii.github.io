@@ -1,0 +1,1333 @@
+{
+ "schema_version": 1,
+ "source": "Hevy",
+ "units": "lb",
+ "timezone": "America/Los_Angeles",
+ "coverage": {
+  "first_date": "2026-10-20",
+  "last_date": "2026-12-03",
+  "workouts": 17
+ },
+ "methodology": {
+  "working_sets": "Warm-up sets are excluded everywhere.",
+  "e1rm": "Estimated 1RM uses the Epley formula (weight x (1 + reps/30)) on the best working set with 1-12 reps.",
+  "best_set": "Isolation lifts show the heaviest working set instead of an estimated 1RM.",
+  "compound": "Hevy has no compound flag; exercises with 2+ secondary muscle groups are treated as compound.",
+  "volume": "Volume is weight x reps across working sets of weighted exercises; bodyweight work is not counted.",
+  "muscles": "Muscle map: each working set counts 1 toward its primary muscle and 0.5 toward each secondary muscle.",
+  "dates": "Dates are local to America/Los_Angeles.",
+  "excluded": "Warm-up, cool-down and stretching entries are not counted as training.",
+  "privacy": "Workout titles, descriptions and notes are not published."
+ },
+ "daily": [
+  {
+   "date": "2026-10-20",
+   "sessions": 1,
+   "minutes": 29,
+   "working_sets": 9,
+   "volume_lb": 5400,
+   "groups": {
+    "Legs": 9
+   },
+   "muscles": {
+    "calves": 1.5,
+    "glutes": 1.5,
+    "hamstrings": 4.5,
+    "quadriceps": 6.0
+   }
+  },
+  {
+   "date": "2026-10-21",
+   "sessions": 1,
+   "minutes": 44,
+   "working_sets": 18,
+   "volume_lb": 7141,
+   "groups": {
+    "Back": 9,
+    "Shoulders": 3,
+    "Arms": 6
+   },
+   "muscles": {
+    "biceps": 10.5,
+    "forearms": 4.5,
+    "lats": 4.5,
+    "neck": 1.5,
+    "shoulders": 3.0,
+    "traps": 3.0,
+    "upper_back": 4.5
+   }
+  },
+  {
+   "date": "2026-10-29",
+   "sessions": 1,
+   "minutes": 56,
+   "working_sets": 18,
+   "volume_lb": 8802,
+   "groups": {
+    "Chest": 9,
+    "Shoulders": 6,
+    "Arms": 3
+   },
+   "muscles": {
+    "chest": 9.0,
+    "shoulders": 9.0,
+    "triceps": 7.5
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "sessions": 1,
+   "minutes": 47,
+   "working_sets": 18,
+   "volume_lb": 10923,
+   "groups": {
+    "Back": 9,
+    "Shoulders": 3,
+    "Arms": 6
+   },
+   "muscles": {
+    "biceps": 10.5,
+    "forearms": 4.5,
+    "lats": 4.5,
+    "neck": 1.5,
+    "shoulders": 3.0,
+    "traps": 3.0,
+    "upper_back": 4.5
+   }
+  },
+  {
+   "date": "2026-11-02",
+   "sessions": 1,
+   "minutes": 33,
+   "working_sets": 9,
+   "volume_lb": 13900,
+   "groups": {
+    "Legs": 9
+   },
+   "muscles": {
+    "calves": 1.5,
+    "glutes": 1.5,
+    "hamstrings": 4.5,
+    "quadriceps": 6.0
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "sessions": 1,
+   "minutes": 64,
+   "working_sets": 20,
+   "volume_lb": 9164,
+   "groups": {
+    "Chest": 9,
+    "Shoulders": 6,
+    "Arms": 5
+   },
+   "muscles": {
+    "chest": 9.0,
+    "shoulders": 9.0,
+    "triceps": 9.5
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "sessions": 1,
+   "minutes": 50,
+   "working_sets": 21,
+   "volume_lb": 12985,
+   "groups": {
+    "Back": 9,
+    "Shoulders": 3,
+    "Arms": 9
+   },
+   "muscles": {
+    "biceps": 10.5,
+    "forearms": 7.5,
+    "lats": 4.5,
+    "neck": 1.5,
+    "shoulders": 3.0,
+    "traps": 3.0,
+    "upper_back": 4.5
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "sessions": 1,
+   "minutes": 70,
+   "working_sets": 22,
+   "volume_lb": 11410,
+   "groups": {
+    "Chest": 9,
+    "Shoulders": 6,
+    "Arms": 7
+   },
+   "muscles": {
+    "chest": 9.0,
+    "forearms": 3.0,
+    "shoulders": 9.0,
+    "triceps": 8.5
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "sessions": 1,
+   "minutes": 60,
+   "working_sets": 21,
+   "volume_lb": 15014,
+   "groups": {
+    "Back": 9,
+    "Shoulders": 3,
+    "Arms": 9
+   },
+   "muscles": {
+    "biceps": 10.5,
+    "forearms": 7.5,
+    "lats": 4.5,
+    "neck": 1.5,
+    "shoulders": 3.0,
+    "traps": 3.0,
+    "upper_back": 4.5
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "sessions": 1,
+   "minutes": 5,
+   "working_sets": 26,
+   "volume_lb": 7209,
+   "groups": {
+    "Back": 6,
+    "Legs": 9,
+    "Arms": 3,
+    "Core": 8
+   },
+   "muscles": {
+    "abdominals": 8.0,
+    "biceps": 5.0,
+    "forearms": 2.0,
+    "glutes": 8.0,
+    "hamstrings": 7.5,
+    "lats": 8.5,
+    "lower_back": 6.5,
+    "quadriceps": 2.5,
+    "traps": 2.5,
+    "upper_back": 6.5
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "sessions": 1,
+   "minutes": 8,
+   "working_sets": 19,
+   "volume_lb": 4059,
+   "groups": {
+    "Legs": 9,
+    "Shoulders": 5,
+    "Other": 5
+   },
+   "muscles": {
+    "calves": 2.5,
+    "glutes": 4.5,
+    "hamstrings": 4.5,
+    "quadriceps": 9.0,
+    "shoulders": 5.0,
+    "triceps": 2.5
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "sessions": 1,
+   "minutes": 6,
+   "working_sets": 19,
+   "volume_lb": 459,
+   "groups": {
+    "Back": 6,
+    "Other": 13
+   },
+   "muscles": {
+    "forearms": 3.0,
+    "lats": 3.0,
+    "upper_back": 6.0
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "sessions": 1,
+   "minutes": 20,
+   "working_sets": 10,
+   "volume_lb": 0,
+   "groups": {
+    "Chest": 10
+   },
+   "muscles": {
+    "chest": 10.0,
+    "shoulders": 5.0,
+    "triceps": 5.0
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "sessions": 1,
+   "minutes": 5,
+   "working_sets": 24,
+   "volume_lb": 4784,
+   "groups": {
+    "Legs": 21,
+    "Core": 3
+   },
+   "muscles": {
+    "abdominals": 4.5,
+    "calves": 3.0,
+    "glutes": 9.0,
+    "hamstrings": 9.0,
+    "lats": 1.5,
+    "lower_back": 1.5,
+    "quadriceps": 13.5,
+    "upper_back": 1.5
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "sessions": 1,
+   "minutes": 5,
+   "working_sets": 16,
+   "volume_lb": 1940,
+   "groups": {
+    "Chest": 7,
+    "Core": 3,
+    "Other": 6
+   },
+   "muscles": {
+    "abdominals": 3.0,
+    "chest": 7.0,
+    "forearms": 1.5,
+    "shoulders": 3.5,
+    "triceps": 3.5
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "sessions": 1,
+   "minutes": 3,
+   "working_sets": 14,
+   "volume_lb": 4409,
+   "groups": {
+    "Back": 5,
+    "Legs": 7,
+    "Other": 2
+   },
+   "muscles": {
+    "biceps": 2.5,
+    "calves": 1.0,
+    "forearms": 2.5,
+    "glutes": 6.0,
+    "hamstrings": 3.5,
+    "lats": 7.5,
+    "lower_back": 2.5,
+    "quadriceps": 4.5,
+    "traps": 2.5,
+    "upper_back": 5.0
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "sessions": 1,
+   "minutes": 8,
+   "working_sets": 32,
+   "volume_lb": 3862,
+   "groups": {
+    "Legs": 6,
+    "Other": 26
+   },
+   "muscles": {
+    "glutes": 3.0,
+    "hamstrings": 3.0,
+    "quadriceps": 6.0
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "id": "50DFDFAB",
+   "title": "Incline Bench Press (Barbell)",
+   "equipment": "barbell",
+   "group": "Chest",
+   "type": "weight_reps",
+   "measure": "e1rm",
+   "sessions": [
+    {
+     "date": "2026-10-29",
+     "value": 86.7,
+     "weight": 65.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-03",
+     "value": 93.3,
+     "weight": 70.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-17",
+     "value": 100.0,
+     "weight": 75.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-30",
+     "value": 118.3,
+     "weight": 101.4,
+     "reps": 5
+    }
+   ]
+  },
+  {
+   "id": "79D0BB3A",
+   "title": "Bench Press (Barbell)",
+   "equipment": "barbell",
+   "group": "Chest",
+   "type": "weight_reps",
+   "measure": "e1rm",
+   "sessions": [
+    {
+     "date": "2026-10-29",
+     "value": 100.0,
+     "weight": 75.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-03",
+     "value": 100.0,
+     "weight": 75.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-17",
+     "value": 106.7,
+     "weight": 80.0,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "D3E2AB55",
+   "title": "Incline Chest Fly (Dumbbell)",
+   "equipment": "dumbbell",
+   "group": "Chest",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-10-29",
+     "value": 50.0,
+     "weight": 50.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-03",
+     "value": 50.0,
+     "weight": 50.0,
+     "reps": 11
+    },
+    {
+     "date": "2026-11-17",
+     "value": 50.0,
+     "weight": 50.0,
+     "reps": 12
+    }
+   ]
+  },
+  {
+   "id": "392887AA",
+   "title": "Push Up",
+   "equipment": "none",
+   "group": "Chest",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-28",
+     "value": 15,
+     "reps": 15
+    },
+    {
+     "date": "2026-11-30",
+     "value": 25,
+     "reps": 25
+    }
+   ]
+  },
+  {
+   "id": "B74A95BB",
+   "title": "Kneeling Push Up",
+   "equipment": "none",
+   "group": "Chest",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-30",
+     "value": 25,
+     "reps": 25
+    }
+   ]
+  },
+  {
+   "id": "55E6546F",
+   "title": "Bent Over Row (Barbell)",
+   "equipment": "barbell",
+   "group": "Back",
+   "type": "weight_reps",
+   "measure": "e1rm",
+   "sessions": [
+    {
+     "date": "2026-10-21",
+     "value": 80.0,
+     "weight": 60.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-10-30",
+     "value": 88.7,
+     "weight": 70.0,
+     "reps": 8
+    },
+    {
+     "date": "2026-11-04",
+     "value": 93.3,
+     "weight": 70.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-18",
+     "value": 91.0,
+     "weight": 70.0,
+     "reps": 9
+    }
+   ]
+  },
+  {
+   "id": "473CF5B8",
+   "title": "Lat Pulldown (Machine)",
+   "equipment": "machine",
+   "group": "Back",
+   "type": "weight_reps",
+   "measure": "e1rm",
+   "sessions": [
+    {
+     "date": "2026-10-21",
+     "value": 120.0,
+     "weight": 90.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-10-30",
+     "value": 133.3,
+     "weight": 100.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-04",
+     "value": 133.0,
+     "weight": 105.0,
+     "reps": 8
+    },
+    {
+     "date": "2026-11-18",
+     "value": 139.3,
+     "weight": 110.0,
+     "reps": 8
+    }
+   ]
+  },
+  {
+   "id": "ABEC557F",
+   "title": "Shrug (Dumbbell)",
+   "equipment": "dumbbell",
+   "group": "Back",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-10-21",
+     "value": 40.0,
+     "weight": 40.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-10-30",
+     "value": 100.0,
+     "weight": 100.0,
+     "reps": 12
+    },
+    {
+     "date": "2026-11-04",
+     "value": 100.0,
+     "weight": 100.0,
+     "reps": 12
+    },
+    {
+     "date": "2026-11-18",
+     "value": 100.0,
+     "weight": 100.0,
+     "reps": 15
+    }
+   ]
+  },
+  {
+   "id": "56808FD2",
+   "title": "Pull Up (Band)",
+   "equipment": "resistance_band",
+   "group": "Back",
+   "type": "bodyweight_assisted",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-24",
+     "value": 7,
+     "reps": 7
+    },
+    {
+     "date": "2026-12-01",
+     "value": 8,
+     "reps": 8,
+     "weight": 33.1
+    }
+   ]
+  },
+  {
+   "id": "4F5866F8",
+   "title": "Back Extension (Hyperextension)",
+   "equipment": "machine",
+   "group": "Back",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-24",
+     "value": 10,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "B9380898",
+   "title": "Dead Hang",
+   "equipment": "none",
+   "group": "Back",
+   "type": "duration",
+   "measure": "time",
+   "sessions": [
+    {
+     "date": "2026-11-26",
+     "value": 15
+    }
+   ]
+  },
+  {
+   "id": "C6272009",
+   "title": "Deadlift (Barbell)",
+   "equipment": "barbell",
+   "group": "Legs",
+   "type": "weight_reps",
+   "measure": "e1rm",
+   "sessions": [
+    {
+     "date": "2026-11-24",
+     "value": 176.7,
+     "weight": 143.3,
+     "reps": 7
+    },
+    {
+     "date": "2026-12-01",
+     "value": 139.6,
+     "weight": 110.2,
+     "reps": 8
+    }
+   ]
+  },
+  {
+   "id": "75A4F6C4",
+   "title": "Leg Extension (Machine)",
+   "equipment": "machine",
+   "group": "Legs",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-10-20",
+     "value": 100.0,
+     "weight": 100.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-02",
+     "value": 130.0,
+     "weight": 130.0,
+     "reps": 12
+    }
+   ]
+  },
+  {
+   "id": "72CFFAD5",
+   "title": "Romanian Deadlift (Dumbbell)",
+   "equipment": "dumbbell",
+   "group": "Legs",
+   "type": "weight_reps",
+   "measure": "e1rm",
+   "sessions": [
+    {
+     "date": "2026-11-24",
+     "value": 58.8,
+     "weight": 44.1,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-29",
+     "value": 30.9,
+     "weight": 22.0,
+     "reps": 12
+    }
+   ]
+  },
+  {
+   "id": "11A123F3",
+   "title": "Seated Leg Curl (Machine)",
+   "equipment": "machine",
+   "group": "Legs",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-10-20",
+     "value": 100.0,
+     "weight": 100.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-02",
+     "value": 110.0,
+     "weight": 110.0,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "56092DD1",
+   "title": "Box Jump",
+   "equipment": "other",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-25",
+     "value": 30,
+     "reps": 30
+    }
+   ]
+  },
+  {
+   "id": "3D0C7C75",
+   "title": "Goblet Squat",
+   "equipment": "dumbbell",
+   "group": "Legs",
+   "type": "weight_reps",
+   "measure": "e1rm",
+   "sessions": [
+    {
+     "date": "2026-11-29",
+     "value": 30.9,
+     "weight": 22.0,
+     "reps": 12
+    }
+   ]
+  },
+  {
+   "id": "70D4EBBF",
+   "title": "Jump Squat",
+   "equipment": "none",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-01",
+     "value": 30,
+     "reps": 30
+    }
+   ]
+  },
+  {
+   "id": "C7973E0E",
+   "title": "Leg Press (Machine)",
+   "equipment": "machine",
+   "group": "Legs",
+   "type": "weight_reps",
+   "measure": "e1rm",
+   "sessions": [
+    {
+     "date": "2026-11-02",
+     "value": 280.0,
+     "weight": 210.0,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "6E6EE645",
+   "title": "Lunge (Barbell)",
+   "equipment": "barbell",
+   "group": "Legs",
+   "type": "weight_reps",
+   "measure": "e1rm",
+   "sessions": [
+    {
+     "date": "2026-11-29",
+     "value": 73.5,
+     "weight": 55.1,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "3FF6A22E",
+   "title": "Pistol Squat",
+   "equipment": "none",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-03",
+     "value": 7,
+     "reps": 7
+    }
+   ]
+  },
+  {
+   "id": "487B3755",
+   "title": "Single Leg Hip Thrust",
+   "equipment": "none",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-29",
+     "value": 20,
+     "reps": 20
+    }
+   ]
+  },
+  {
+   "id": "238BA231",
+   "title": "Single Leg Standing Calf Raise",
+   "equipment": "none",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-29",
+     "value": 30,
+     "reps": 30
+    }
+   ]
+  },
+  {
+   "id": "9694DA61",
+   "title": "Squat (Bodyweight)",
+   "equipment": "none",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-10-20",
+     "value": 25,
+     "reps": 25
+    }
+   ]
+  },
+  {
+   "id": "128A2381",
+   "title": "Step Up",
+   "equipment": "other",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-25",
+     "value": 14,
+     "reps": 14
+    }
+   ]
+  },
+  {
+   "id": "C8706C80",
+   "title": "Wall Sit",
+   "equipment": "other",
+   "group": "Legs",
+   "type": "duration",
+   "measure": "time",
+   "sessions": [
+    {
+     "date": "2026-11-29",
+     "value": 30
+    }
+   ]
+  },
+  {
+   "id": "BE640BA0",
+   "title": "Face Pull",
+   "equipment": "machine",
+   "group": "Shoulders",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-10-21",
+     "value": 36.0,
+     "weight": 36.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-10-30",
+     "value": 40.0,
+     "weight": 40.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-04",
+     "value": 40.0,
+     "weight": 40.0,
+     "reps": 12
+    },
+    {
+     "date": "2026-11-18",
+     "value": 44.0,
+     "weight": 44.0,
+     "reps": 8
+    }
+   ]
+  },
+  {
+   "id": "422B08F1",
+   "title": "Lateral Raise (Dumbbell)",
+   "equipment": "dumbbell",
+   "group": "Shoulders",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-10-29",
+     "value": 30.0,
+     "weight": 30.0,
+     "reps": 12
+    },
+    {
+     "date": "2026-11-03",
+     "value": 50.0,
+     "weight": 50.0,
+     "reps": 5
+    },
+    {
+     "date": "2026-11-17",
+     "value": 40.0,
+     "weight": 40.0,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "878CD1D0",
+   "title": "Shoulder Press (Dumbbell)",
+   "equipment": "dumbbell",
+   "group": "Shoulders",
+   "type": "weight_reps",
+   "measure": "e1rm",
+   "sessions": [
+    {
+     "date": "2026-10-29",
+     "value": 66.7,
+     "weight": 50.0,
+     "reps": 10
+    },
+    {
+     "date": "2026-11-03",
+     "value": 60.0,
+     "weight": 50.0,
+     "reps": 6
+    },
+    {
+     "date": "2026-11-17",
+     "value": 63.3,
+     "weight": 50.0,
+     "reps": 8
+    }
+   ]
+  },
+  {
+   "id": "91AF29E0",
+   "title": "Seated Overhead Press (Barbell)",
+   "equipment": "barbell",
+   "group": "Shoulders",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-11-25",
+     "value": 61.7,
+     "weight": 61.7,
+     "reps": 7
+    }
+   ]
+  },
+  {
+   "id": "37FCC2BB",
+   "title": "Bicep Curl (Dumbbell)",
+   "equipment": "dumbbell",
+   "group": "Arms",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-10-21",
+     "value": 20.0,
+     "weight": 20.0,
+     "reps": 8
+    },
+    {
+     "date": "2026-10-30",
+     "value": 40.0,
+     "weight": 40.0,
+     "reps": 6
+    },
+    {
+     "date": "2026-11-04",
+     "value": 40.0,
+     "weight": 40.0,
+     "reps": 8
+    },
+    {
+     "date": "2026-11-18",
+     "value": 40.0,
+     "weight": 40.0,
+     "reps": 8
+    },
+    {
+     "date": "2026-11-24",
+     "value": 22.0,
+     "weight": 22.0,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "DDB29047",
+   "title": "Behind the Back Wrist Curl (Barbell)",
+   "equipment": "barbell",
+   "group": "Arms",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-11-04",
+     "value": 30.0,
+     "weight": 30.0,
+     "reps": 25
+    },
+    {
+     "date": "2026-11-17",
+     "value": 30.0,
+     "weight": 30.0,
+     "reps": 25
+    },
+    {
+     "date": "2026-11-18",
+     "value": 40.0,
+     "weight": 40.0,
+     "reps": 25
+    }
+   ]
+  },
+  {
+   "id": "36E8F14E",
+   "title": "Hammer Curl (Cable)",
+   "equipment": "machine",
+   "group": "Arms",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-10-30",
+     "value": 44.0,
+     "weight": 44.0,
+     "reps": 7
+    },
+    {
+     "date": "2026-11-04",
+     "value": 44.0,
+     "weight": 44.0,
+     "reps": 7
+    },
+    {
+     "date": "2026-11-18",
+     "value": 44.0,
+     "weight": 44.0,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "94B7239B",
+   "title": "Triceps Rope Pushdown",
+   "equipment": "machine",
+   "group": "Arms",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-10-29",
+     "value": 29.0,
+     "weight": 29.0,
+     "reps": 12
+    },
+    {
+     "date": "2026-11-03",
+     "value": 29.0,
+     "weight": 29.0,
+     "reps": 6
+    },
+    {
+     "date": "2026-11-17",
+     "value": 29.0,
+     "weight": 29.0,
+     "reps": 8
+    }
+   ]
+  },
+  {
+   "id": "3092FADD",
+   "title": "Triceps Extension (Machine)",
+   "equipment": "machine",
+   "group": "Arms",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-11-03",
+     "value": 55.0,
+     "weight": 55.0,
+     "reps": 6
+    },
+    {
+     "date": "2026-11-17",
+     "value": 50.0,
+     "weight": 50.0,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "7E3BC8B6",
+   "title": "Hammer Curl (Dumbbell)",
+   "equipment": "dumbbell",
+   "group": "Arms",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-10-21",
+     "value": 20.0,
+     "weight": 20.0,
+     "reps": 8
+    }
+   ]
+  },
+  {
+   "id": "08590920",
+   "title": "Hanging Knee Raise",
+   "equipment": "none",
+   "group": "Core",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-30",
+     "value": 15,
+     "reps": 15
+    }
+   ]
+  },
+  {
+   "id": "970ADF87",
+   "title": "Hollow Rock",
+   "equipment": "none",
+   "group": "Core",
+   "type": "duration",
+   "measure": "time",
+   "sessions": [
+    {
+     "date": "2026-11-24",
+     "value": 20
+    }
+   ]
+  },
+  {
+   "id": "022DF610",
+   "title": "Sit Up",
+   "equipment": "none",
+   "group": "Core",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-29",
+     "value": 20,
+     "reps": 20
+    }
+   ]
+  },
+  {
+   "id": "BB792A36",
+   "title": "Burpee",
+   "equipment": "none",
+   "group": "Other",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-26",
+     "value": 5,
+     "reps": 5
+    },
+    {
+     "date": "2026-11-30",
+     "value": 12,
+     "reps": 12
+    },
+    {
+     "date": "2026-12-03",
+     "value": 8,
+     "reps": 8
+    }
+   ]
+  },
+  {
+   "id": "A1F47ACC",
+   "title": "Wall Ball",
+   "equipment": "other",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-11-25",
+     "value": 30.9,
+     "weight": 30.9,
+     "reps": 14
+    },
+    {
+     "date": "2026-12-03",
+     "value": 30.9,
+     "weight": 30.9,
+     "reps": 14
+    }
+   ]
+  },
+  {
+   "id": "F51D9080",
+   "title": "Ball Slams",
+   "equipment": "other",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-12-03",
+     "value": 26.5,
+     "weight": 26.5,
+     "reps": 8
+    }
+   ]
+  },
+  {
+   "id": "F4E77594",
+   "title": "Hang Snatch",
+   "equipment": "barbell",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-11-26",
+     "value": 59.5,
+     "weight": 59.5,
+     "reps": 2
+    }
+   ]
+  },
+  {
+   "id": "040BA2E3",
+   "title": "Jump Rope",
+   "equipment": "other",
+   "group": "Other",
+   "type": "duration",
+   "measure": "time",
+   "sessions": [
+    {
+     "date": "2026-12-03",
+     "value": 45
+    }
+   ]
+  },
+  {
+   "id": "F49E31D6",
+   "title": "Mountain Climber",
+   "equipment": "none",
+   "group": "Other",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-01",
+     "value": 80,
+     "reps": 80
+    }
+   ]
+  },
+  {
+   "id": "0222DB42",
+   "title": "Rowing Machine",
+   "equipment": "machine",
+   "group": "Other",
+   "type": "distance_duration",
+   "measure": "distance",
+   "sessions": [
+    {
+     "date": "2026-11-30",
+     "value": 1000,
+     "seconds": 80
+    }
+   ]
+  },
+  {
+   "id": "AC1BB830",
+   "title": "Running",
+   "equipment": "none",
+   "group": "Other",
+   "type": "distance_duration",
+   "measure": "distance",
+   "sessions": [
+    {
+     "date": "2026-12-03",
+     "value": 400,
+     "seconds": 90
+    }
+   ]
+  }
+ ],
+ "generated_at": "2026-12-04T21:30:13+00:00"
+}
