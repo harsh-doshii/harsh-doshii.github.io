@@ -5,8 +5,8 @@
  "timezone": "America/Los_Angeles",
  "coverage": {
   "first_date": "2026-10-20",
-  "last_date": "2026-12-08",
-  "workouts": 19
+  "last_date": "2026-12-10",
+  "workouts": 20
  },
  "methodology": {
   "working_sets": "Warm-up sets are excluded everywhere.",
@@ -371,6 +371,30 @@
     "traps": 2.5,
     "triceps": 7.0,
     "upper_back": 7.0
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "sessions": 1,
+   "minutes": 6,
+   "working_sets": 24,
+   "volume_lb": 3900,
+   "groups": {
+    "Legs": 4,
+    "Shoulders": 5,
+    "Arms": 7,
+    "Core": 4,
+    "Other": 4
+   },
+   "muscles": {
+    "abdominals": 4.0,
+    "calves": 2.0,
+    "chest": 2.0,
+    "glutes": 2.0,
+    "hamstrings": 2.0,
+    "quadriceps": 6.5,
+    "shoulders": 7.0,
+    "triceps": 9.5
    }
   }
  ],
@@ -821,6 +845,21 @@
    ]
   },
   {
+   "id": "07EBC4DC",
+   "title": "Lateral Box Jump",
+   "equipment": "other",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-10",
+     "value": 12,
+     "reps": 12
+    }
+   ]
+  },
+  {
    "id": "C7973E0E",
    "title": "Leg Press (Machine)",
    "equipment": "machine",
@@ -1044,6 +1083,12 @@
      "value": 61.7,
      "weight": 44.1,
      "reps": 12
+    },
+    {
+     "date": "2026-12-10",
+     "value": 87.5,
+     "weight": 77.2,
+     "reps": 4
     }
    ]
   },
@@ -1104,6 +1149,40 @@
    ]
   },
   {
+   "id": "94B7239B",
+   "title": "Triceps Rope Pushdown",
+   "equipment": "machine",
+   "group": "Arms",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-10-29",
+     "value": 29.0,
+     "weight": 29.0,
+     "reps": 12
+    },
+    {
+     "date": "2026-11-03",
+     "value": 29.0,
+     "weight": 29.0,
+     "reps": 6
+    },
+    {
+     "date": "2026-11-17",
+     "value": 29.0,
+     "weight": 29.0,
+     "reps": 8
+    },
+    {
+     "date": "2026-12-10",
+     "value": 29.0,
+     "weight": 29.0,
+     "reps": 8
+    }
+   ]
+  },
+  {
    "id": "DDB29047",
    "title": "Behind the Back Wrist Curl (Barbell)",
    "equipment": "barbell",
@@ -1156,34 +1235,6 @@
      "value": 44.0,
      "weight": 44.0,
      "reps": 10
-    }
-   ]
-  },
-  {
-   "id": "94B7239B",
-   "title": "Triceps Rope Pushdown",
-   "equipment": "machine",
-   "group": "Arms",
-   "type": "weight_reps",
-   "measure": "best_set",
-   "sessions": [
-    {
-     "date": "2026-10-29",
-     "value": 29.0,
-     "weight": 29.0,
-     "reps": 12
-    },
-    {
-     "date": "2026-11-03",
-     "value": 29.0,
-     "weight": 29.0,
-     "reps": 6
-    },
-    {
-     "date": "2026-11-17",
-     "value": 29.0,
-     "weight": 29.0,
-     "reps": 8
     }
    ]
   },
@@ -1241,6 +1292,21 @@
    ]
   },
   {
+   "id": "28BB4A95",
+   "title": "Triceps Dip",
+   "equipment": "machine",
+   "group": "Arms",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-10",
+     "value": 12,
+     "reps": 12
+    }
+   ]
+  },
+  {
    "id": "123EE239",
    "title": "Zottman Curl (Dumbbell)",
    "equipment": "dumbbell",
@@ -1253,6 +1319,21 @@
      "value": 33.1,
      "weight": 33.1,
      "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "A01BE509",
+   "title": "Elbow to Knee",
+   "equipment": "none",
+   "group": "Core",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-10",
+     "value": 12,
+     "reps": 12
     }
    ]
   },
@@ -1326,6 +1407,34 @@
    ]
   },
   {
+   "id": "A1F47ACC",
+   "title": "Wall Ball",
+   "equipment": "other",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-11-25",
+     "value": 30.9,
+     "weight": 30.9,
+     "reps": 14
+    },
+    {
+     "date": "2026-12-03",
+     "value": 30.9,
+     "weight": 30.9,
+     "reps": 14
+    },
+    {
+     "date": "2026-12-10",
+     "value": 30.9,
+     "weight": 30.9,
+     "reps": 14
+    }
+   ]
+  },
+  {
    "id": "F49E31D6",
    "title": "Mountain Climber",
    "equipment": "none",
@@ -1362,28 +1471,6 @@
      "date": "2026-12-08",
      "value": 1000,
      "seconds": 80
-    }
-   ]
-  },
-  {
-   "id": "A1F47ACC",
-   "title": "Wall Ball",
-   "equipment": "other",
-   "group": "Other",
-   "type": "weight_reps",
-   "measure": "best_set",
-   "sessions": [
-    {
-     "date": "2026-11-25",
-     "value": 30.9,
-     "weight": 30.9,
-     "reps": 14
-    },
-    {
-     "date": "2026-12-03",
-     "value": 30.9,
-     "weight": 30.9,
-     "reps": 14
     }
    ]
   },
@@ -1465,5 +1552,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-10T04:14:28+00:00"
+ "generated_at": "2026-12-10T09:55:34+00:00"
 }
