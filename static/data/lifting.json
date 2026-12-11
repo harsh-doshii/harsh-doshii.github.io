@@ -2,10 +2,10 @@
  "schema_version": 1,
  "source": "Hevy",
  "units": "lb",
- "timezone": "America/Los_Angeles",
+ "timezone": "local",
  "coverage": {
   "first_date": "2026-10-20",
-  "last_date": "2026-12-10",
+  "last_date": "2026-12-11",
   "workouts": 21
  },
  "methodology": {
@@ -15,7 +15,7 @@
   "compound": "Hevy has no compound flag; exercises with 2+ secondary muscle groups are treated as compound.",
   "volume": "Volume is weight x reps across working sets of weighted exercises; bodyweight work is not counted.",
   "muscles": "Muscle map: each working set counts 1 toward its primary muscle and 0.5 toward each secondary muscle.",
-  "dates": "Dates are local to America/Los_Angeles.",
+  "dates": "Dates use the local timezone where each workout took place (from Apple Watch via Google Health; fallback America/Los_Angeles).",
   "excluded": "Warm-up, cool-down and stretching entries are not counted as training.",
   "privacy": "Workout titles, descriptions and notes are not published."
  },
@@ -96,7 +96,7 @@
    }
   },
   {
-   "date": "2026-11-02",
+   "date": "2026-11-03",
    "sessions": 1,
    "minutes": 33,
    "working_sets": 9,
@@ -112,7 +112,7 @@
    }
   },
   {
-   "date": "2026-11-03",
+   "date": "2026-11-04",
    "sessions": 1,
    "minutes": 64,
    "working_sets": 20,
@@ -129,7 +129,7 @@
    }
   },
   {
-   "date": "2026-11-04",
+   "date": "2026-11-05",
    "sessions": 1,
    "minutes": 50,
    "working_sets": 21,
@@ -150,7 +150,7 @@
    }
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-11-18",
    "sessions": 1,
    "minutes": 70,
    "working_sets": 22,
@@ -168,7 +168,7 @@
    }
   },
   {
-   "date": "2026-11-18",
+   "date": "2026-11-19",
    "sessions": 1,
    "minutes": 60,
    "working_sets": 21,
@@ -189,7 +189,7 @@
    }
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "sessions": 1,
    "minutes": 5,
    "working_sets": 26,
@@ -214,7 +214,7 @@
    }
   },
   {
-   "date": "2026-11-25",
+   "date": "2026-11-26",
    "sessions": 1,
    "minutes": 8,
    "working_sets": 19,
@@ -234,7 +234,7 @@
    }
   },
   {
-   "date": "2026-11-26",
+   "date": "2026-11-27",
    "sessions": 1,
    "minutes": 6,
    "working_sets": 19,
@@ -265,7 +265,7 @@
    }
   },
   {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "sessions": 1,
    "minutes": 5,
    "working_sets": 24,
@@ -286,7 +286,7 @@
    }
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "sessions": 1,
    "minutes": 5,
    "working_sets": 16,
@@ -305,7 +305,7 @@
    }
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "sessions": 1,
    "minutes": 3,
    "working_sets": 14,
@@ -329,7 +329,7 @@
    }
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "sessions": 1,
    "minutes": 8,
    "working_sets": 32,
@@ -346,55 +346,88 @@
   },
   {
    "date": "2026-12-08",
-   "sessions": 2,
-   "minutes": 16,
-   "working_sets": 35,
-   "volume_lb": 10512,
+   "sessions": 1,
+   "minutes": 8,
+   "working_sets": 18,
+   "volume_lb": 3655,
    "groups": {
     "Chest": 5,
+    "Shoulders": 3,
+    "Arms": 3,
+    "Other": 7
+   },
+   "muscles": {
+    "chest": 6.5,
+    "quadriceps": 1.5,
+    "shoulders": 7.0,
+    "triceps": 7.0
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "sessions": 1,
+   "minutes": 8,
+   "working_sets": 17,
+   "volume_lb": 6856,
+   "groups": {
     "Back": 6,
     "Legs": 5,
-    "Shoulders": 3,
-    "Arms": 6,
-    "Other": 10
+    "Arms": 3,
+    "Other": 3
    },
    "muscles": {
     "biceps": 6.0,
-    "chest": 6.5,
     "forearms": 4.5,
     "glutes": 5.0,
     "hamstrings": 2.5,
     "lats": 7.0,
     "lower_back": 2.5,
-    "quadriceps": 4.0,
-    "shoulders": 7.0,
+    "quadriceps": 2.5,
     "traps": 2.5,
-    "triceps": 7.0,
     "upper_back": 7.0
    }
   },
   {
    "date": "2026-12-10",
-   "sessions": 2,
-   "minutes": 11,
-   "working_sets": 47,
-   "volume_lb": 6380,
+   "sessions": 1,
+   "minutes": 6,
+   "working_sets": 24,
+   "volume_lb": 3900,
    "groups": {
-    "Legs": 12,
+    "Legs": 4,
     "Shoulders": 5,
     "Arms": 7,
-    "Core": 12,
-    "Other": 11
+    "Core": 4,
+    "Other": 4
    },
    "muscles": {
-    "abdominals": 12.0,
-    "calves": 6.0,
+    "abdominals": 4.0,
+    "calves": 2.0,
     "chest": 2.0,
-    "glutes": 6.0,
-    "hamstrings": 6.0,
-    "quadriceps": 14.5,
+    "glutes": 2.0,
+    "hamstrings": 2.0,
+    "quadriceps": 6.5,
     "shoulders": 7.0,
     "triceps": 9.5
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "sessions": 1,
+   "minutes": 5,
+   "working_sets": 23,
+   "volume_lb": 2480,
+   "groups": {
+    "Legs": 8,
+    "Core": 8,
+    "Other": 7
+   },
+   "muscles": {
+    "abdominals": 8.0,
+    "calves": 4.0,
+    "glutes": 4.0,
+    "hamstrings": 4.0,
+    "quadriceps": 8.0
    }
   }
  ],
@@ -414,13 +447,13 @@
      "reps": 10
     },
     {
-     "date": "2026-11-03",
+     "date": "2026-11-04",
      "value": 100.0,
      "weight": 75.0,
      "reps": 10
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-18",
      "value": 106.7,
      "weight": 80.0,
      "reps": 10
@@ -448,19 +481,19 @@
      "reps": 10
     },
     {
-     "date": "2026-11-03",
+     "date": "2026-11-04",
      "value": 93.3,
      "weight": 70.0,
      "reps": 10
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-18",
      "value": 100.0,
      "weight": 75.0,
      "reps": 10
     },
     {
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "value": 118.3,
      "weight": 101.4,
      "reps": 5
@@ -482,13 +515,13 @@
      "reps": 10
     },
     {
-     "date": "2026-11-03",
+     "date": "2026-11-04",
      "value": 50.0,
      "weight": 50.0,
      "reps": 11
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-18",
      "value": 50.0,
      "weight": 50.0,
      "reps": 12
@@ -509,7 +542,7 @@
      "reps": 15
     },
     {
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "value": 25,
      "reps": 25
     }
@@ -524,7 +557,7 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "value": 25,
      "reps": 25
     }
@@ -551,13 +584,13 @@
      "reps": 8
     },
     {
-     "date": "2026-11-04",
+     "date": "2026-11-05",
      "value": 93.3,
      "weight": 70.0,
      "reps": 10
     },
     {
-     "date": "2026-11-18",
+     "date": "2026-11-19",
      "value": 91.0,
      "weight": 70.0,
      "reps": 9
@@ -585,13 +618,13 @@
      "reps": 10
     },
     {
-     "date": "2026-11-04",
+     "date": "2026-11-05",
      "value": 133.0,
      "weight": 105.0,
      "reps": 8
     },
     {
-     "date": "2026-11-18",
+     "date": "2026-11-19",
      "value": 139.3,
      "weight": 110.0,
      "reps": 8
@@ -619,13 +652,13 @@
      "reps": 12
     },
     {
-     "date": "2026-11-04",
+     "date": "2026-11-05",
      "value": 100.0,
      "weight": 100.0,
      "reps": 12
     },
     {
-     "date": "2026-11-18",
+     "date": "2026-11-19",
      "value": 100.0,
      "weight": 100.0,
      "reps": 15
@@ -641,18 +674,18 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-25",
      "value": 7,
      "reps": 7
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "value": 8,
      "reps": 8,
      "weight": 33.1
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "value": 10,
      "reps": 10,
      "weight": 33.1
@@ -668,7 +701,7 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-25",
      "value": 10,
      "reps": 10
     }
@@ -683,7 +716,7 @@
    "measure": "time",
    "sessions": [
     {
-     "date": "2026-11-26",
+     "date": "2026-11-27",
      "value": 15
     }
    ]
@@ -697,7 +730,7 @@
    "measure": "e1rm",
    "sessions": [
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "value": 61.7,
      "weight": 44.1,
      "reps": 12
@@ -713,19 +746,19 @@
    "measure": "e1rm",
    "sessions": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-25",
      "value": 176.7,
      "weight": 143.3,
      "reps": 7
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "value": 139.6,
      "weight": 110.2,
      "reps": 8
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "value": 174.9,
      "weight": 154.3,
      "reps": 4
@@ -741,12 +774,12 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "value": 30,
      "reps": 30
     },
     {
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 12,
      "reps": 12
     }
@@ -767,7 +800,7 @@
      "reps": 10
     },
     {
-     "date": "2026-11-02",
+     "date": "2026-11-03",
      "value": 130.0,
      "weight": 130.0,
      "reps": 12
@@ -783,13 +816,13 @@
    "measure": "e1rm",
    "sessions": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-25",
      "value": 58.8,
      "weight": 44.1,
      "reps": 10
     },
     {
-     "date": "2026-11-29",
+     "date": "2026-11-30",
      "value": 30.9,
      "weight": 22.0,
      "reps": 12
@@ -811,7 +844,7 @@
      "reps": 10
     },
     {
-     "date": "2026-11-02",
+     "date": "2026-11-03",
      "value": 110.0,
      "weight": 110.0,
      "reps": 10
@@ -827,7 +860,7 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-11-25",
+     "date": "2026-11-26",
      "value": 30,
      "reps": 30
     }
@@ -842,7 +875,7 @@
    "measure": "e1rm",
    "sessions": [
     {
-     "date": "2026-11-29",
+     "date": "2026-11-30",
      "value": 30.9,
      "weight": 22.0,
      "reps": 12
@@ -873,7 +906,7 @@
    "measure": "e1rm",
    "sessions": [
     {
-     "date": "2026-11-02",
+     "date": "2026-11-03",
      "value": 280.0,
      "weight": 210.0,
      "reps": 10
@@ -889,7 +922,7 @@
    "measure": "e1rm",
    "sessions": [
     {
-     "date": "2026-11-29",
+     "date": "2026-11-30",
      "value": 73.5,
      "weight": 55.1,
      "reps": 10
@@ -905,7 +938,7 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "value": 7,
      "reps": 7
     }
@@ -920,7 +953,7 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-11-29",
+     "date": "2026-11-30",
      "value": 20,
      "reps": 20
     }
@@ -935,7 +968,7 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-11-29",
+     "date": "2026-11-30",
      "value": 30,
      "reps": 30
     }
@@ -965,7 +998,7 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-11-25",
+     "date": "2026-11-26",
      "value": 14,
      "reps": 14
     }
@@ -980,7 +1013,7 @@
    "measure": "time",
    "sessions": [
     {
-     "date": "2026-11-29",
+     "date": "2026-11-30",
      "value": 30
     }
    ]
@@ -1006,13 +1039,13 @@
      "reps": 10
     },
     {
-     "date": "2026-11-04",
+     "date": "2026-11-05",
      "value": 40.0,
      "weight": 40.0,
      "reps": 12
     },
     {
-     "date": "2026-11-18",
+     "date": "2026-11-19",
      "value": 44.0,
      "weight": 44.0,
      "reps": 8
@@ -1034,13 +1067,13 @@
      "reps": 12
     },
     {
-     "date": "2026-11-03",
+     "date": "2026-11-04",
      "value": 50.0,
      "weight": 50.0,
      "reps": 5
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-18",
      "value": 40.0,
      "weight": 40.0,
      "reps": 10
@@ -1062,13 +1095,13 @@
      "reps": 10
     },
     {
-     "date": "2026-11-03",
+     "date": "2026-11-04",
      "value": 60.0,
      "weight": 50.0,
      "reps": 6
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-18",
      "value": 63.3,
      "weight": 50.0,
      "reps": 8
@@ -1106,7 +1139,7 @@
    "measure": "best_set",
    "sessions": [
     {
-     "date": "2026-11-25",
+     "date": "2026-11-26",
      "value": 61.7,
      "weight": 61.7,
      "reps": 7
@@ -1134,19 +1167,19 @@
      "reps": 6
     },
     {
-     "date": "2026-11-04",
+     "date": "2026-11-05",
      "value": 40.0,
      "weight": 40.0,
      "reps": 8
     },
     {
-     "date": "2026-11-18",
+     "date": "2026-11-19",
      "value": 40.0,
      "weight": 40.0,
      "reps": 8
     },
     {
-     "date": "2026-11-24",
+     "date": "2026-11-25",
      "value": 22.0,
      "weight": 22.0,
      "reps": 10
@@ -1168,13 +1201,13 @@
      "reps": 12
     },
     {
-     "date": "2026-11-03",
+     "date": "2026-11-04",
      "value": 29.0,
      "weight": 29.0,
      "reps": 6
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-18",
      "value": 29.0,
      "weight": 29.0,
      "reps": 8
@@ -1196,19 +1229,19 @@
    "measure": "best_set",
    "sessions": [
     {
-     "date": "2026-11-04",
-     "value": 30.0,
-     "weight": 30.0,
-     "reps": 25
-    },
-    {
-     "date": "2026-11-17",
+     "date": "2026-11-05",
      "value": 30.0,
      "weight": 30.0,
      "reps": 25
     },
     {
      "date": "2026-11-18",
+     "value": 30.0,
+     "weight": 30.0,
+     "reps": 25
+    },
+    {
+     "date": "2026-11-19",
      "value": 40.0,
      "weight": 40.0,
      "reps": 25
@@ -1230,13 +1263,13 @@
      "reps": 7
     },
     {
-     "date": "2026-11-04",
+     "date": "2026-11-05",
      "value": 44.0,
      "weight": 44.0,
      "reps": 7
     },
     {
-     "date": "2026-11-18",
+     "date": "2026-11-19",
      "value": 44.0,
      "weight": 44.0,
      "reps": 10
@@ -1252,13 +1285,13 @@
    "measure": "best_set",
    "sessions": [
     {
-     "date": "2026-11-03",
+     "date": "2026-11-04",
      "value": 55.0,
      "weight": 55.0,
      "reps": 6
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-18",
      "value": 50.0,
      "weight": 50.0,
      "reps": 10
@@ -1320,7 +1353,7 @@
    "measure": "best_set",
    "sessions": [
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "value": 33.1,
      "weight": 33.1,
      "reps": 10
@@ -1336,11 +1369,11 @@
    "measure": "time",
    "sessions": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-25",
      "value": 20
     },
     {
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 20
     }
    ]
@@ -1369,7 +1402,7 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "value": 15,
      "reps": 15
     }
@@ -1384,7 +1417,7 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-11-29",
+     "date": "2026-11-30",
      "value": 20,
      "reps": 20
     }
@@ -1399,17 +1432,17 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-11-26",
+     "date": "2026-11-27",
      "value": 5,
      "reps": 5
     },
     {
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "value": 12,
      "reps": 12
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "value": 8,
      "reps": 8
     }
@@ -1424,13 +1457,13 @@
    "measure": "best_set",
    "sessions": [
     {
-     "date": "2026-11-25",
+     "date": "2026-11-26",
      "value": 30.9,
      "weight": 30.9,
      "reps": 14
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "value": 30.9,
      "weight": 30.9,
      "reps": 14
@@ -1452,7 +1485,7 @@
    "measure": "reps",
    "sessions": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "value": 80,
      "reps": 80
     },
@@ -1472,7 +1505,7 @@
    "measure": "distance",
    "sessions": [
     {
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "value": 1000,
      "seconds": 80
     },
@@ -1492,7 +1525,7 @@
    "measure": "best_set",
    "sessions": [
     {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "value": 26.5,
      "weight": 26.5,
      "reps": 8
@@ -1508,7 +1541,7 @@
    "measure": "best_set",
    "sessions": [
     {
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 132.3,
      "weight": 132.3,
      "reps": 5
@@ -1524,7 +1557,7 @@
    "measure": "best_set",
    "sessions": [
     {
-     "date": "2026-11-26",
+     "date": "2026-11-27",
      "value": 59.5,
      "weight": 59.5,
      "reps": 2
@@ -1540,7 +1573,7 @@
    "measure": "time",
    "sessions": [
     {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "value": 45
     }
    ]
@@ -1554,7 +1587,7 @@
    "measure": "best_set",
    "sessions": [
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "value": 35.3,
      "weight": 35.3,
      "reps": 10
@@ -1570,7 +1603,7 @@
    "measure": "best_set",
    "sessions": [
     {
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 88.2,
      "weight": 88.2,
      "reps": 3
@@ -1586,12 +1619,12 @@
    "measure": "distance",
    "sessions": [
     {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "value": 400,
      "seconds": 90
     }
    ]
   }
  ],
- "generated_at": "2026-12-11T06:38:18+00:00"
+ "generated_at": "2026-12-11T07:25:59+00:00"
 }
