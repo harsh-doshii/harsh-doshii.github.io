@@ -216,6 +216,10 @@ def google_datapoints(token, path, filter_expr=None, page_size=1000, max_pages=1
     return points
 
 
+def source_package(point):
+    return ((point.get("dataSource") or {}).get("application") or {}).get("packageName") or ""
+
+
 def resolve_workout_timezones(workouts):
     """Infer each workout's local timezone from Google Health exercise and step intervals."""
     if not workouts:
@@ -241,19 +245,25 @@ def resolve_workout_timezones(workouts):
         ]
         return bool(start_utcs) and max(start_utcs) < cutoff
 
+    hevy_samples, apple_samples = [], []
     try:
         ex_points = google_datapoints(token, "exercise", page_size=1000, stop_if=older_than_cutoff)
-        exercise_samples = [
-            parsed
-            for p in ex_points
-            if (parsed := parse_utc_offset((p.get("exercise") or {}).get("interval") or {})) is not None
-        ]
+        for p in ex_points:
+            parsed = parse_utc_offset((p.get("exercise") or {}).get("interval") or {})
+            if parsed is None:
+                continue
+            pkg = source_package(p)
+            if pkg == "com.hevyapp.hevy":
+                hevy_samples.append(parsed)
+            elif pkg == "com.apple.health":
+                apple_samples.append(parsed)
     except RuntimeError as err:
         print(f"Warning: {err}; skipping Google Health exercise lookup.", file=sys.stderr)
-        exercise_samples = []
 
     for s, t in times:
-        tz = closest_offset(t, exercise_samples, 2 * 3600)
+        tz = closest_offset(t, hevy_samples, 2 * 3600)
+        if tz is None:
+            tz = closest_offset(t, apple_samples, 2 * 3600)
         if tz is not None:
             offsets[s] = tz
 
@@ -272,11 +282,15 @@ def resolve_workout_timezones(workouts):
                 step_filter = f'steps.interval.start_time >= "{w_lo}" AND steps.interval.start_time < "{w_hi}"'
                 page_size = 200 if hours == 2 else 1000
                 pts = google_datapoints(token, "steps", step_filter, page_size=page_size)
-                window_samples = [
-                    parsed
-                    for p in pts
-                    if (parsed := parse_utc_offset((p.get("steps") or {}).get("interval") or {})) is not None
-                ]
+                hk_samples, all_samples = [], []
+                for p in pts:
+                    parsed = parse_utc_offset((p.get("steps") or {}).get("interval") or {})
+                    if parsed is None:
+                        continue
+                    all_samples.append(parsed)
+                    if (p.get("dataSource") or {}).get("platform") == "HEALTH_KIT":
+                        hk_samples.append(parsed)
+                window_samples = hk_samples or all_samples
                 step_samples.extend(window_samples)
                 if window_samples:
                     tz = closest_offset(t, window_samples, hours * 3600)
