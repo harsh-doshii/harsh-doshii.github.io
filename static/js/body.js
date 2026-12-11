@@ -196,10 +196,10 @@
   }
 
   /* ---------- calendar heatmap: one hue, more volume = stronger ---------- */
-  function heatmap(host, start, byDay) {
+  function heatmap(host, start, byDay, end = today) {
     const offset = start.getDay();
     const dates = [];
-    for (const d = new Date(start); d <= today; d.setDate(d.getDate() + 1)) dates.push(new Date(d));
+    for (const d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) dates.push(new Date(d));
     const weeks = Math.ceil((dates.length + offset) / 7);
     const cell = weeks <= 8 ? 20 : weeks <= 16 ? 16 : 12, gap = weeks <= 16 ? 3 : 2;
     const trained = dates.filter((d) => byDay[dayKey(d)]).length;
@@ -655,8 +655,10 @@
     const sessions = days.reduce((a, d) => a + d.sessions, 0), sets = days.reduce((a, d) => a + d.working_sets, 0), volume = days.reduce((a, d) => a + d.volume_lb, 0);
     // Per-week rate counts only the days since I started logging, not the empty part of the range.
     const first = data.coverage.first_date ? parseDay(data.coverage.first_date) : today;
+    const last = data.coverage.last_date ? parseDay(data.coverage.last_date) : today;
+    const calEnd = last > today ? last : today;
     const spanStart = first > rangeStart() ? first : rangeStart();
-    const spanDays = Math.max(7, Math.round((today - spanStart) / 864e5) + 1);
+    const spanDays = Math.max(7, Math.round((calEnd - spanStart) / 864e5) + 1);
     root.append(...h2('Consistency', 'Every training day, shaded by total volume. Hover a day for details.'),
       el('div', { class: 'bp-facts' },
         el('div', {}, el('strong', { text: String(sessions) }), 'Sessions'),
@@ -691,7 +693,7 @@
     rec.pending.forEach((draw) => draw());
     cardio.pending.forEach((draw) => draw());
     f.pending.forEach((draw) => draw());
-    heatmap(heatHost, calStart, byDay);
+    heatmap(heatHost, calStart, byDay, calEnd);
     if (hasMuscles) muscleMap(mapHost, totals);
   }
 

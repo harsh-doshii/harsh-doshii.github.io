@@ -3,6 +3,10 @@
 
 Read-only: this only ever makes GET requests. Needs HEVY_API_KEY in the environment
 (locally: `set -a; . ~/.config/blog/hevy.env; set +a`; in CI: a repository secret).
+Optionally uses GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET and GOOGLE_REFRESH_TOKEN
+(locally: `set -a; . ~/.config/blog/google-health.env; set +a`; in CI: repository
+secrets) to infer the local timezone where each workout took place from Apple Watch /
+iPhone data in Google Health, falling back to BODY_TZ when unavailable.
 
 The output keeps exact daily values but leaves out workout titles, descriptions and
 notes. If the data hasn't changed, the file isn't rewritten, so the nightly job only
@@ -19,11 +23,13 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 API = "https://api.hevyapp.com"
+GOOGLE_API = "https://health.googleapis.com/v4/users/me/dataTypes"
+GOOGLE_TOKEN_URL = "https://oauth2.googleapis.com/token"
 OUT = Path(__file__).resolve().parent.parent / "static" / "data" / "lifting.json"
 TZ = ZoneInfo(os.environ.get("BODY_TZ", "America/Los_Angeles"))
 KG_TO_LB = 2.2046226218
@@ -89,8 +95,203 @@ def paged(path, key, page_size):
         page += 1
 
 
-def local_date(iso):
-    return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(TZ).date().isoformat()
+def parse_iso(iso):
+    return datetime.fromisoformat(iso.replace("Z", "+00:00"))
+
+
+def utc_rfc3339(dt):
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def parse_utc_offset(interval):
+    """Extract (start_utc, tz) from a Google Health interval dict, or None."""
+    if not isinstance(interval, dict):
+        return None
+    start_str = interval.get("startTime")
+    if not isinstance(start_str, str):
+        return None
+    try:
+        start_dt = parse_iso(start_str)
+    except ValueError:
+        return None
+    if start_dt.tzinfo is None:
+        return None
+    start_utc = start_dt.astimezone(timezone.utc)
+
+    offset_str = interval.get("startUtcOffset")
+    if isinstance(offset_str, str) and offset_str.endswith("s"):
+        try:
+            secs = round(float(offset_str[:-1]))
+            return start_utc, timezone(timedelta(seconds=secs))
+        except (ValueError, TypeError):
+            pass
+
+    civil = interval.get("civilStartTime")
+    if isinstance(civil, dict):
+        d = civil.get("date")
+        t = civil.get("time")
+        if isinstance(d, dict) and isinstance(t, dict):
+            try:
+                civil_dt = datetime(
+                    int(d["year"]),
+                    int(d["month"]),
+                    int(d["day"]),
+                    int(t["hours"]),
+                    int(t["minutes"]),
+                    int(t.get("seconds", 0)),
+                )
+                diff_secs = round((civil_dt - start_utc.replace(tzinfo=None)).total_seconds() / 60) * 60
+                if -12 * 3600 <= diff_secs <= 14 * 3600:
+                    return start_utc, timezone(timedelta(seconds=diff_secs))
+            except (KeyError, ValueError, TypeError):
+                pass
+    return None
+
+
+def closest_offset(target_utc, samples, max_gap_seconds):
+    """Return tz of the sample closest to target_utc within max_gap_seconds, else None."""
+    best_tz = None
+    best_gap = None
+    for sample_utc, tz in samples:
+        gap = abs((sample_utc - target_utc).total_seconds())
+        if gap <= max_gap_seconds and (best_gap is None or gap < best_gap):
+            best_gap = gap
+            best_tz = tz
+    return best_tz
+
+
+def google_access_token():
+    env = {k: os.environ.get(k) for k in ("GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET", "GOOGLE_REFRESH_TOKEN")}
+    if not all(env.values()):
+        return None
+    body = urllib.parse.urlencode({
+        "client_id": env["GOOGLE_CLIENT_ID"],
+        "client_secret": env["GOOGLE_CLIENT_SECRET"],
+        "refresh_token": env["GOOGLE_REFRESH_TOKEN"],
+        "grant_type": "refresh_token",
+    }).encode()
+    try:
+        with urllib.request.urlopen(urllib.request.Request(GOOGLE_TOKEN_URL, data=body), timeout=30) as resp:
+            return json.load(resp)["access_token"]
+    except urllib.error.HTTPError as err:
+        raise RuntimeError(f"Could not get a Google access token ({err.code})") from err
+    except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as err:
+        raise RuntimeError(f"Could not get a Google access token: {err}") from err
+
+
+def google_datapoints(token, path, filter_expr=None, page_size=1000, max_pages=10, retries=4, stop_if=None):
+    points = []
+    page = None
+    for _ in range(max_pages):
+        params = {"pageSize": page_size}
+        if filter_expr:
+            params["filter"] = filter_expr
+        if page:
+            params["pageToken"] = page
+        url = f"{GOOGLE_API}/{path}/dataPoints?{urllib.parse.urlencode(params)}"
+        req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}", "Accept": "application/json"})
+        data = None
+        for attempt in range(retries + 1):
+            try:
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    data = json.load(resp)
+                    break
+            except urllib.error.HTTPError as err:
+                if err.code in (429, 500, 502, 503, 504) and attempt < retries:
+                    time.sleep(2 ** attempt)
+                    continue
+                raise RuntimeError(f"Google Health API error {err.code} on {path}") from err
+            except (urllib.error.URLError, TimeoutError, ValueError) as err:
+                if attempt < retries:
+                    time.sleep(2 ** attempt)
+                    continue
+                raise RuntimeError(f"Could not reach Google Health API ({path}): {err}") from err
+        page_points = data.get("dataPoints", [])
+        points.extend(page_points)
+        if stop_if and stop_if(page_points):
+            break
+        page = data.get("nextPageToken")
+        if not page:
+            break
+    return points
+
+
+def resolve_workout_timezones(workouts):
+    """Infer each workout's local timezone from Google Health exercise and step intervals."""
+    if not workouts:
+        return {}
+    try:
+        token = google_access_token()
+    except RuntimeError as err:
+        print(f"Warning: {err}; falling back to {TZ}.", file=sys.stderr)
+        return {}
+    if not token:
+        return {}
+
+    times = [(s, parse_iso(s).astimezone(timezone.utc)) for s in sorted({wk["start_time"] for wk in workouts})]
+    offsets = {}
+
+    cutoff = min(t for _, t in times) - timedelta(days=7)
+
+    def older_than_cutoff(page_points):
+        start_utcs = [
+            parsed[0]
+            for p in page_points
+            if (parsed := parse_utc_offset((p.get("exercise") or {}).get("interval") or {})) is not None
+        ]
+        return bool(start_utcs) and max(start_utcs) < cutoff
+
+    try:
+        ex_points = google_datapoints(token, "exercise", page_size=1000, stop_if=older_than_cutoff)
+        exercise_samples = [
+            parsed
+            for p in ex_points
+            if (parsed := parse_utc_offset((p.get("exercise") or {}).get("interval") or {})) is not None
+        ]
+    except RuntimeError as err:
+        print(f"Warning: {err}; skipping Google Health exercise lookup.", file=sys.stderr)
+        exercise_samples = []
+
+    for s, t in times:
+        tz = closest_offset(t, exercise_samples, 2 * 3600)
+        if tz is not None:
+            offsets[s] = tz
+
+    step_samples = []
+    for s, t in times:
+        if s in offsets:
+            continue
+        tz = closest_offset(t, step_samples, 2 * 3600)
+        if tz is not None:
+            offsets[s] = tz
+            continue
+        try:
+            for hours in (2, 12, 24):
+                w_lo = utc_rfc3339(t - timedelta(hours=hours))
+                w_hi = utc_rfc3339(t + timedelta(hours=hours))
+                step_filter = f'steps.interval.start_time >= "{w_lo}" AND steps.interval.start_time < "{w_hi}"'
+                page_size = 200 if hours == 2 else 1000
+                pts = google_datapoints(token, "steps", step_filter, page_size=page_size)
+                window_samples = [
+                    parsed
+                    for p in pts
+                    if (parsed := parse_utc_offset((p.get("steps") or {}).get("interval") or {})) is not None
+                ]
+                step_samples.extend(window_samples)
+                if window_samples:
+                    tz = closest_offset(t, window_samples, hours * 3600)
+                    if tz is not None:
+                        offsets[s] = tz
+                        break
+        except RuntimeError as err:
+            print(f"Warning: {err}; remaining workouts fall back to {TZ}.", file=sys.stderr)
+            break
+
+    return offsets
+
+
+def local_date(iso, tz=TZ):
+    return parse_iso(iso).astimezone(tz).date().isoformat()
 
 
 def lb(kg):
@@ -157,14 +358,15 @@ def session_value(measure, sets):
     return None
 
 
-def build(workouts, templates):
+def build(workouts, templates, offsets=None):
     by_id = {t["id"]: t for t in templates}
     days = defaultdict(lambda: {"sessions": 0, "minutes": 0, "working_sets": 0, "volume_lb": 0.0,
                                 "groups": defaultdict(int), "muscles": defaultdict(float)})
     series = defaultdict(dict)  # template id -> date -> best value that day
 
     for wk in sorted(workouts, key=lambda w: w["start_time"]):
-        date = local_date(wk["start_time"])
+        tz = (offsets or {}).get(wk["start_time"], TZ)
+        date = local_date(wk["start_time"], tz)
         day = days[date]
         day["sessions"] += 1
         if wk.get("end_time"):
@@ -221,11 +423,12 @@ def build(workouts, templates):
         })
     exercises.sort(key=lambda e: (GROUP_ORDER.index(e["group"]), -len(e["sessions"]), e["title"]))
 
+    has_offsets = bool(offsets)
     return {
         "schema_version": SCHEMA_VERSION,
         "source": "Hevy",
         "units": "lb",
-        "timezone": str(TZ),
+        "timezone": "local" if has_offsets else str(TZ),
         "coverage": {
             "first_date": daily[0]["date"] if daily else None,
             "last_date": daily[-1]["date"] if daily else None,
@@ -238,7 +441,7 @@ def build(workouts, templates):
             "compound": "Hevy has no compound flag; exercises with 2+ secondary muscle groups are treated as compound.",
             "volume": "Volume is weight x reps across working sets of weighted exercises; bodyweight work is not counted.",
             "muscles": f"Muscle map: each working set counts 1 toward its primary muscle and {SECONDARY_WEIGHT} toward each secondary muscle.",
-            "dates": f"Dates are local to {TZ}.",
+            "dates": f"Dates use the local timezone where each workout took place (from Apple Watch via Google Health; fallback {TZ})." if has_offsets else f"Dates are local to {TZ}.",
             "excluded": "Warm-up, cool-down and stretching entries are not counted as training.",
             "privacy": "Workout titles, descriptions and notes are not published.",
         },
@@ -250,7 +453,8 @@ def build(workouts, templates):
 def main():
     workouts = paged("/v1/workouts", "workouts", 10)
     templates = paged("/v1/exercise_templates", "exercise_templates", 100)
-    data = build(workouts, templates)
+    offsets = resolve_workout_timezones(workouts)
+    data = build(workouts, templates, offsets)
 
     if OUT.exists():
         try:
