@@ -6,7 +6,7 @@
  "coverage": {
   "first_date": "2026-10-20",
   "last_date": "2026-12-10",
-  "workouts": 20
+  "workouts": 21
  },
  "methodology": {
   "working_sets": "Warm-up sets are excluded everywhere.",
@@ -375,24 +375,24 @@
   },
   {
    "date": "2026-12-10",
-   "sessions": 1,
-   "minutes": 6,
-   "working_sets": 24,
-   "volume_lb": 3900,
+   "sessions": 2,
+   "minutes": 11,
+   "working_sets": 47,
+   "volume_lb": 6380,
    "groups": {
-    "Legs": 4,
+    "Legs": 12,
     "Shoulders": 5,
     "Arms": 7,
-    "Core": 4,
-    "Other": 4
+    "Core": 12,
+    "Other": 11
    },
    "muscles": {
-    "abdominals": 4.0,
-    "calves": 2.0,
+    "abdominals": 12.0,
+    "calves": 6.0,
     "chest": 2.0,
-    "glutes": 2.0,
-    "hamstrings": 2.0,
-    "quadriceps": 6.5,
+    "glutes": 6.0,
+    "hamstrings": 6.0,
+    "quadriceps": 14.5,
     "shoulders": 7.0,
     "triceps": 9.5
    }
@@ -733,6 +733,26 @@
    ]
   },
   {
+   "id": "70D4EBBF",
+   "title": "Jump Squat",
+   "equipment": "none",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-01",
+     "value": 30,
+     "reps": 30
+    },
+    {
+     "date": "2026-12-10",
+     "value": 12,
+     "reps": 12
+    }
+   ]
+  },
+  {
    "id": "75A4F6C4",
    "title": "Leg Extension (Machine)",
    "equipment": "machine",
@@ -826,21 +846,6 @@
      "value": 30.9,
      "weight": 22.0,
      "reps": 12
-    }
-   ]
-  },
-  {
-   "id": "70D4EBBF",
-   "title": "Jump Squat",
-   "equipment": "none",
-   "group": "Legs",
-   "type": "reps_only",
-   "measure": "reps",
-   "sessions": [
-    {
-     "date": "2026-12-01",
-     "value": 30,
-     "reps": 30
     }
    ]
   },
@@ -1323,6 +1328,24 @@
    ]
   },
   {
+   "id": "970ADF87",
+   "title": "Hollow Rock",
+   "equipment": "none",
+   "group": "Core",
+   "type": "duration",
+   "measure": "time",
+   "sessions": [
+    {
+     "date": "2026-11-24",
+     "value": 20
+    },
+    {
+     "date": "2026-12-10",
+     "value": 20
+    }
+   ]
+  },
+  {
    "id": "A01BE509",
    "title": "Elbow to Knee",
    "equipment": "none",
@@ -1349,20 +1372,6 @@
      "date": "2026-11-30",
      "value": 15,
      "reps": 15
-    }
-   ]
-  },
-  {
-   "id": "970ADF87",
-   "title": "Hollow Rock",
-   "equipment": "none",
-   "group": "Core",
-   "type": "duration",
-   "measure": "time",
-   "sessions": [
-    {
-     "date": "2026-11-24",
-     "value": 20
     }
    ]
   },
@@ -1491,6 +1500,22 @@
    ]
   },
   {
+   "id": "652FEA39",
+   "title": "Clean Pull",
+   "equipment": "barbell",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-12-10",
+     "value": 132.3,
+     "weight": 132.3,
+     "reps": 5
+    }
+   ]
+  },
+  {
    "id": "F4E77594",
    "title": "Hang Snatch",
    "equipment": "barbell",
@@ -1537,6 +1562,22 @@
    ]
   },
   {
+   "id": "C628D768",
+   "title": "Power Clean",
+   "equipment": "barbell",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-12-10",
+     "value": 88.2,
+     "weight": 88.2,
+     "reps": 3
+    }
+   ]
+  },
+  {
    "id": "AC1BB830",
    "title": "Running",
    "equipment": "none",
@@ -1552,5 +1593,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-10T09:55:34+00:00"
+ "generated_at": "2026-12-11T06:38:18+00:00"
 }
