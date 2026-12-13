@@ -4,8 +4,8 @@
  "timezone": "America/Los_Angeles",
  "coverage": {
   "first_date": "2026-03-04",
-  "last_date": "2026-12-10",
-  "days": 282
+  "last_date": "2026-12-11",
+  "days": 283
  },
  "sources": {
   "rhr": {
@@ -1638,6 +1638,10 @@
    "rhr": 73,
    "hrv": 36.0,
    "steps": 11840
+  },
+  {
+   "date": "2026-12-11",
+   "steps": 9541
   }
  ],
  "vo2_max": [
@@ -1766,5 +1770,5 @@
    "value": 50.1
   }
  ],
- "generated_at": "2026-12-12T06:35:26+00:00"
+ "generated_at": "2026-12-13T05:15:12+00:00"
 }
