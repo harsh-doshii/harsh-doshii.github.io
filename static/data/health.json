@@ -13,7 +13,7 @@
    "Fitbit Air": 32
   },
   "hrv": {
-   "Apple Watch": 253
+   "Apple Watch": 254
   },
   "steps": "All sources, merged by Google",
   "vo2_max": {
@@ -1636,16 +1636,17 @@
   {
    "date": "2026-12-10",
    "rhr": 73,
-   "hrv": 36.0,
-   "steps": 11840
+   "hrv": 46.9,
+   "steps": 12523
   },
   {
    "date": "2026-12-11",
-   "steps": 9541
+   "hrv": 62.7,
+   "steps": 11305
   },
   {
    "date": "2026-12-12",
-   "steps": 4751
+   "steps": 4784
   },
   {
    "date": "2026-12-13",
@@ -1782,5 +1783,5 @@
    "value": 50.1
   }
  ],
- "generated_at": "2026-12-15T10:51:10+00:00"
+ "generated_at": "2026-12-16T06:37:17+00:00"
 }

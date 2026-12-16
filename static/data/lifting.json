@@ -5,8 +5,8 @@
  "timezone": "local",
  "coverage": {
   "first_date": "2026-10-20",
-  "last_date": "2026-12-11",
-  "workouts": 21
+  "last_date": "2026-12-16",
+  "workouts": 22
  },
  "methodology": {
   "working_sets": "Warm-up sets are excluded everywhere.",
@@ -429,6 +429,24 @@
     "hamstrings": 4.0,
     "quadriceps": 8.0
    }
+  },
+  {
+   "date": "2026-12-16",
+   "sessions": 1,
+   "minutes": 4,
+   "working_sets": 24,
+   "volume_lb": 4259,
+   "groups": {
+    "Back": 8,
+    "Shoulders": 8,
+    "Other": 8
+   },
+   "muscles": {
+    "glutes": 4.0,
+    "hamstrings": 4.0,
+    "lower_back": 8.0,
+    "shoulders": 8.0
+   }
   }
  ],
  "exercises": [
@@ -734,6 +752,21 @@
      "value": 61.7,
      "weight": 44.1,
      "reps": 12
+    }
+   ]
+  },
+  {
+   "id": "218DA87C",
+   "title": "Superman",
+   "equipment": "none",
+   "group": "Back",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-16",
+     "value": 5,
+     "reps": 5
     }
    ]
   },
@@ -1131,6 +1164,22 @@
    ]
   },
   {
+   "id": "DBF9273A",
+   "title": "Plate Front Raise",
+   "equipment": "plate",
+   "group": "Shoulders",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-12-16",
+     "value": 33.1,
+     "weight": 33.1,
+     "reps": 7
+    }
+   ]
+  },
+  {
    "id": "91AF29E0",
    "title": "Seated Overhead Press (Barbell)",
    "equipment": "barbell",
@@ -1477,6 +1526,28 @@
    ]
   },
   {
+   "id": "652FEA39",
+   "title": "Clean Pull",
+   "equipment": "barbell",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-12-11",
+     "value": 132.3,
+     "weight": 132.3,
+     "reps": 5
+    },
+    {
+     "date": "2026-12-16",
+     "value": 99.2,
+     "weight": 99.2,
+     "reps": 5
+    }
+   ]
+  },
+  {
    "id": "F49E31D6",
    "title": "Mountain Climber",
    "equipment": "none",
@@ -1529,22 +1600,6 @@
      "value": 26.5,
      "weight": 26.5,
      "reps": 8
-    }
-   ]
-  },
-  {
-   "id": "652FEA39",
-   "title": "Clean Pull",
-   "equipment": "barbell",
-   "group": "Other",
-   "type": "weight_reps",
-   "measure": "best_set",
-   "sessions": [
-    {
-     "date": "2026-12-11",
-     "value": 132.3,
-     "weight": 132.3,
-     "reps": 5
     }
    ]
   },
@@ -1611,6 +1666,22 @@
    ]
   },
   {
+   "id": "E22F9358",
+   "title": "Power Snatch",
+   "equipment": "barbell",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-12-16",
+     "value": 83.8,
+     "weight": 83.8,
+     "reps": 3
+    }
+   ]
+  },
+  {
    "id": "AC1BB830",
    "title": "Running",
    "equipment": "none",
@@ -1626,5 +1697,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-11T07:33:51+00:00"
+ "generated_at": "2026-12-16T06:37:13+00:00"
 }
