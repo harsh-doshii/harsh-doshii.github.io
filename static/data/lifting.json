@@ -5,8 +5,8 @@
  "timezone": "local",
  "coverage": {
   "first_date": "2026-10-20",
-  "last_date": "2026-12-16",
-  "workouts": 22
+  "last_date": "2026-12-17",
+  "workouts": 23
  },
  "methodology": {
   "working_sets": "Warm-up sets are excluded everywhere.",
@@ -366,7 +366,7 @@
   {
    "date": "2026-12-09",
    "sessions": 1,
-   "minutes": 8,
+   "minutes": 50,
    "working_sets": 17,
    "volume_lb": 6856,
    "groups": {
@@ -390,7 +390,7 @@
   {
    "date": "2026-12-10",
    "sessions": 1,
-   "minutes": 6,
+   "minutes": 52,
    "working_sets": 24,
    "volume_lb": 3900,
    "groups": {
@@ -414,7 +414,7 @@
   {
    "date": "2026-12-11",
    "sessions": 1,
-   "minutes": 5,
+   "minutes": 50,
    "working_sets": 23,
    "volume_lb": 2480,
    "groups": {
@@ -433,7 +433,7 @@
   {
    "date": "2026-12-16",
    "sessions": 1,
-   "minutes": 4,
+   "minutes": 50,
    "working_sets": 24,
    "volume_lb": 4259,
    "groups": {
@@ -446,6 +446,28 @@
     "hamstrings": 4.0,
     "lower_back": 8.0,
     "shoulders": 8.0
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "sessions": 1,
+   "minutes": 55,
+   "working_sets": 30,
+   "volume_lb": 4134,
+   "groups": {
+    "Legs": 15,
+    "Core": 15
+   },
+   "muscles": {
+    "abdominals": 15.0,
+    "calves": 2.5,
+    "glutes": 10.0,
+    "hamstrings": 7.5,
+    "lats": 2.5,
+    "lower_back": 2.5,
+    "quadriceps": 12.5,
+    "traps": 2.5,
+    "upper_back": 2.5
    }
   }
  ],
@@ -799,6 +821,26 @@
    ]
   },
   {
+   "id": "56092DD1",
+   "title": "Box Jump",
+   "equipment": "other",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-26",
+     "value": 30,
+     "reps": 30
+    },
+    {
+     "date": "2026-12-17",
+     "value": 12,
+     "reps": 12
+    }
+   ]
+  },
+  {
    "id": "70D4EBBF",
    "title": "Jump Squat",
    "equipment": "none",
@@ -885,17 +927,18 @@
    ]
   },
   {
-   "id": "56092DD1",
-   "title": "Box Jump",
-   "equipment": "other",
+   "id": "5F4E6DD3",
+   "title": "Deadlift (Dumbbell)",
+   "equipment": "dumbbell",
    "group": "Legs",
-   "type": "reps_only",
-   "measure": "reps",
+   "type": "weight_reps",
+   "measure": "e1rm",
    "sessions": [
     {
-     "date": "2026-11-26",
-     "value": 30,
-     "reps": 30
+     "date": "2026-12-17",
+     "value": 55.1,
+     "weight": 55.1,
+     "reps": 15
     }
    ]
   },
@@ -974,6 +1017,21 @@
      "date": "2026-12-04",
      "value": 7,
      "reps": 7
+    }
+   ]
+  },
+  {
+   "id": "C284D923",
+   "title": "Reverse Lunge",
+   "equipment": "none",
+   "group": "Legs",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-17",
+     "value": 20,
+     "reps": 20
     }
    ]
   },
@@ -1458,6 +1516,35 @@
    ]
   },
   {
+   "id": "BB83BDDE",
+   "title": "Russian Twist (Bodyweight)",
+   "equipment": "none",
+   "group": "Core",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-17",
+     "value": 30,
+     "reps": 30
+    }
+   ]
+  },
+  {
+   "id": "E3EDA509",
+   "title": "Side Plank",
+   "equipment": "none",
+   "group": "Core",
+   "type": "duration",
+   "measure": "time",
+   "sessions": [
+    {
+     "date": "2026-12-17",
+     "value": 45
+    }
+   ]
+  },
+  {
    "id": "022DF610",
    "title": "Sit Up",
    "equipment": "none",
@@ -1697,5 +1784,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-16T06:37:13+00:00"
+ "generated_at": "2026-12-17T18:28:33+00:00"
 }
