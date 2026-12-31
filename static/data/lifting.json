@@ -5,8 +5,8 @@
  "timezone": "local",
  "coverage": {
   "first_date": "2026-10-20",
-  "last_date": "2026-12-30",
-  "workouts": 27
+  "last_date": "2026-12-31",
+  "workouts": 28
  },
  "methodology": {
   "working_sets": "Warm-up sets are excluded everywhere.",
@@ -552,6 +552,30 @@
     "quadriceps": 3.0,
     "upper_back": 1.5
    }
+  },
+  {
+   "date": "2026-12-31",
+   "sessions": 1,
+   "minutes": 55,
+   "working_sets": 30,
+   "volume_lb": 1528,
+   "groups": {
+    "Back": 6,
+    "Legs": 4,
+    "Core": 2,
+    "Other": 18
+   },
+   "muscles": {
+    "abdominals": 2.0,
+    "biceps": 3.0,
+    "calves": 2.0,
+    "forearms": 4.0,
+    "glutes": 2.0,
+    "hamstrings": 2.0,
+    "lats": 6.0,
+    "quadriceps": 4.0,
+    "upper_back": 3.0
+   }
   }
  ],
  "exercises": [
@@ -755,6 +779,39 @@
    ]
   },
   {
+   "id": "56808FD2",
+   "title": "Pull Up (Band)",
+   "equipment": "resistance_band",
+   "group": "Back",
+   "type": "bodyweight_assisted",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-11-25",
+     "value": 7,
+     "reps": 7
+    },
+    {
+     "date": "2026-12-02",
+     "value": 8,
+     "reps": 8,
+     "weight": 33.1
+    },
+    {
+     "date": "2026-12-09",
+     "value": 10,
+     "reps": 10,
+     "weight": 33.1
+    },
+    {
+     "date": "2026-12-31",
+     "value": 4,
+     "reps": 4,
+     "weight": 33.1
+    }
+   ]
+  },
+  {
    "id": "ABEC557F",
    "title": "Shrug (Dumbbell)",
    "equipment": "dumbbell",
@@ -785,33 +842,6 @@
      "value": 100.0,
      "weight": 100.0,
      "reps": 15
-    }
-   ]
-  },
-  {
-   "id": "56808FD2",
-   "title": "Pull Up (Band)",
-   "equipment": "resistance_band",
-   "group": "Back",
-   "type": "bodyweight_assisted",
-   "measure": "reps",
-   "sessions": [
-    {
-     "date": "2026-11-25",
-     "value": 7,
-     "reps": 7
-    },
-    {
-     "date": "2026-12-02",
-     "value": 8,
-     "reps": 8,
-     "weight": 33.1
-    },
-    {
-     "date": "2026-12-09",
-     "value": 10,
-     "reps": 10,
-     "weight": 33.1
     }
    ]
   },
@@ -917,6 +947,11 @@
      "date": "2026-12-30",
      "value": 5,
      "reps": 5
+    },
+    {
+     "date": "2026-12-31",
+     "value": 6,
+     "reps": 6
     }
    ]
   },
@@ -1712,6 +1747,26 @@
    ]
   },
   {
+   "id": "B94E35E1",
+   "title": "Toes to Bar",
+   "equipment": "none",
+   "group": "Core",
+   "type": "reps_only",
+   "measure": "reps",
+   "sessions": [
+    {
+     "date": "2026-12-29",
+     "value": 10,
+     "reps": 10
+    },
+    {
+     "date": "2026-12-31",
+     "value": 8,
+     "reps": 8
+    }
+   ]
+  },
+  {
    "id": "A01BE509",
    "title": "Elbow to Knee",
    "equipment": "none",
@@ -1786,21 +1841,6 @@
    ]
   },
   {
-   "id": "B94E35E1",
-   "title": "Toes to Bar",
-   "equipment": "none",
-   "group": "Core",
-   "type": "reps_only",
-   "measure": "reps",
-   "sessions": [
-    {
-     "date": "2026-12-29",
-     "value": 10,
-     "reps": 10
-    }
-   ]
-  },
-  {
    "id": "BB792A36",
    "title": "Burpee",
    "equipment": "none",
@@ -1827,33 +1867,10 @@
      "date": "2026-12-29",
      "value": 10,
      "reps": 10
-    }
-   ]
-  },
-  {
-   "id": "652FEA39",
-   "title": "Clean Pull",
-   "equipment": "barbell",
-   "group": "Other",
-   "type": "weight_reps",
-   "measure": "best_set",
-   "sessions": [
-    {
-     "date": "2026-12-11",
-     "value": 132.3,
-     "weight": 132.3,
-     "reps": 5
     },
     {
-     "date": "2026-12-16",
-     "value": 99.2,
-     "weight": 99.2,
-     "reps": 5
-    },
-    {
-     "date": "2026-12-30",
-     "value": 119.0,
-     "weight": 119.0,
+     "date": "2026-12-31",
+     "value": 5,
      "reps": 5
     }
    ]
@@ -1883,6 +1900,40 @@
      "value": 30.9,
      "weight": 30.9,
      "reps": 14
+    },
+    {
+     "date": "2026-12-31",
+     "value": 26.5,
+     "weight": 26.5,
+     "reps": 9
+    }
+   ]
+  },
+  {
+   "id": "652FEA39",
+   "title": "Clean Pull",
+   "equipment": "barbell",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-12-11",
+     "value": 132.3,
+     "weight": 132.3,
+     "reps": 5
+    },
+    {
+     "date": "2026-12-16",
+     "value": 99.2,
+     "weight": 99.2,
+     "reps": 5
+    },
+    {
+     "date": "2026-12-30",
+     "value": 119.0,
+     "weight": 119.0,
+     "reps": 5
     }
    ]
   },
@@ -1987,6 +2038,22 @@
    ]
   },
   {
+   "id": "9E09CEC3",
+   "title": "Clean and Jerk",
+   "equipment": "barbell",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-12-31",
+     "value": 66.1,
+     "weight": 66.1,
+     "reps": 1
+    }
+   ]
+  },
+  {
    "id": "50C613D0",
    "title": "Farmers Walk",
    "equipment": "other",
@@ -2062,7 +2129,23 @@
      "seconds": 90
     }
    ]
+  },
+  {
+   "id": "10313AFD",
+   "title": "Thruster (Kettlebell)",
+   "equipment": "kettlebell",
+   "group": "Other",
+   "type": "weight_reps",
+   "measure": "best_set",
+   "sessions": [
+    {
+     "date": "2026-12-31",
+     "value": 33.1,
+     "weight": 33.1,
+     "reps": 7
+    }
+   ]
   }
  ],
- "generated_at": "2026-12-30T23:33:39+00:00"
+ "generated_at": "2026-12-31T20:34:17+00:00"
 }
